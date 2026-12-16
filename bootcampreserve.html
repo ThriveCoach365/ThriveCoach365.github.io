@@ -1,476 +1,339 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Teen Bootcamp 2026 — Reserve a Spot · Thrive</title>
-<meta name="description" content="A five-day residential mentorship bootcamp for high schoolers, 29 November to 3 December 2026 at Joy Homestay, Nkoroi, Kajiado. Scripture, mentors, and honest conversation. KES 7,000 until 25 November.">
+<link rel="icon" type="image/png" href="thrive-icon.png">
+<title>Thrive Bootcamps — Register Your Interest</title>
+<meta name="description" content="A 5-day mentorship bootcamp for ages 16–26. Reserve a spot on the waitlist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<!--
-  BEFORE PUBLISHING — items marked with a yellow "ADD" tag on the page:
-  1. James Theuri's bio and photo (yellow ADD tag in the mentors section).
-  2. Confirm ages, dates and venue against the Thrive website home page (see the gaps list).
-  The M-Pesa Till number (5526724) is taken from the live Jotform registration form.
-  Mentor photos load from the same folder: Faith Gor.jpeg, DSC_0741.jpg, Joseph Kongoro Portrait.jpg, Migok Musawo Portrait.jpeg
-  Early-bird cut-off and registration close are set in the script at the bottom (25 and 27 Nov 2026, 11:59 PM East Africa Time).
-  Drop-off arrangements are not final: see the two places marked 'drop-off' (info pack card and FAQ).
--->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    /* Thrive Teen Bootcamp blue palette (role names kept from the Thrive site stylesheet) */
-    --gold: #2da1eb;        /* medium blue: accents */
-    --gold-light: #8febff;  /* cyan: highlights on dark */
-    --forest: #005da0;      /* dark blue: headings, dark sections */
-    --sage: #3a4956;        /* slate: secondary text */
-    --cream: #f2f6f9;       /* light tint for cards */
-    --warm-white: #fbfcfc;
-    --gray: #e1e3e3;
-    --ink: #152230;
-    --font-display: 'Playfair Display', Georgia, serif;
-    --font-body: 'DM Sans', sans-serif;
+  :root{
+    --dark-blue:#005da0;
+    --med-blue:#2da1eb;
+    --cyan:#8febff;
+    --gray:#e1e3e3;
+    --ink:#173F5F;
+    --bg:#fbfcfc;
+    --white:#ffffff;
+    --pillar-spiritual:#005da0;
+    --pillar-mental:#2da1eb;
+    --pillar-physical:#0e9aa8;
+    --pillar-social:#5c6b7a;
+    --font-display:'Playfair Display',Georgia,serif;
+    --font-body:'DM Sans',Arial,sans-serif;
+    --font-quote:'Playfair Display',Georgia,serif;
+    --font-caption:'DM Sans',Arial,sans-serif;
   }
-  html { scroll-behavior: smooth; }
-  body { font-family: var(--font-body); background: var(--warm-white); color: var(--ink); overflow-x: hidden; line-height: 1.6; }
-  a { color: inherit; }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:var(--font-body);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 40px;}
+  .band{padding:96px 0;}
+  .band-alt{background:var(--gray);}
 
-  /* NAV (as on the Thrive site) */
-  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 18px 40px; background: rgba(251,252,252,0.94); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(45,161,235,0.15); }
-  .nav-logo { font-family: var(--font-display); font-size: 22px; font-weight: 900; color: var(--forest); text-decoration: none; letter-spacing: -0.5px; }
-  .nav-logo span { color: var(--gold); }
-  .nav-links { display: flex; align-items: center; gap: 28px; }
-  .nav-links a { font-size: 13px; font-weight: 500; color: var(--sage); text-decoration: none; transition: color .2s; }
-  .nav-links a:hover, .nav-links a.active { color: var(--forest); }
-  .nav-cta { background: var(--forest); color: #fff; font-family: var(--font-body); font-size: 13px; font-weight: 500; padding: 10px 22px; border-radius: 99px; text-decoration: none; transition: background .2s; }
-  .nav-cta:hover { background: #00477a; }
-
-  /* shared */
-  .inner { max-width: 1100px; margin: 0 auto; }
-  .section { padding: 96px 40px; }
-  .section.cream { background: var(--gray); }
-  .section-label { font-size: 10px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
-  .section-label::before { content: ''; display: block; width: 20px; height: 1px; background: var(--gold); }
-  .section-heading { font-family: var(--font-display); font-size: clamp(28px, 3.5vw, 44px); font-weight: 900; line-height: 1.1; color: var(--forest); letter-spacing: -.5px; margin-bottom: 14px; }
-  .section-heading em { font-style: italic; color: var(--gold); }
-  .section-sub { font-size: 16px; color: #3a4956; line-height: 1.85; font-weight: 300; max-width: 620px; margin-bottom: 48px; }
-  .btn-gold { display: inline-block; background: var(--forest); color: #fff; font-family: var(--font-body); font-size: 14px; font-weight: 500; padding: 14px 30px; border-radius: 99px; text-decoration: none; transition: background .2s, transform .15s; }
-  .btn-gold:hover { background: #00477a; transform: translateY(-1px); }
-  .btn-outline { display: inline-block; background: transparent; color: var(--cream); font-family: var(--font-body); font-size: 14px; font-weight: 500; padding: 13px 24px; border-radius: 99px; border: 1.5px solid rgba(251,252,252,.25); text-decoration: none; transition: border-color .2s; }
-  .btn-outline:hover { border-color: rgba(251,252,252,.6); }
-  .btn-white { display: inline-block; background: #fff; color: var(--forest); font-family: var(--font-body); font-size: 14px; font-weight: 500; padding: 14px 30px; border-radius: 99px; text-decoration: none; transition: background .2s; white-space: nowrap; }
-  .btn-white:hover { background: var(--cream); }
-  .hero .btn-gold, .cta-footer .btn-gold { background: var(--gold-light); color: var(--forest); }
-  .hero .btn-gold:hover, .cta-footer .btn-gold:hover { background: #fff; }
-  .todo { background: #FFF1B8; color: #5b4300; border: 1px dashed #c9963a; border-radius: 4px; padding: 0 6px; font-weight: 500; font-size: .92em; }
-
-  /* HERO */
-  .hero { background: var(--forest); padding: 140px 40px 88px; position: relative; overflow: hidden; }
-  .hero::before { content: 'THRIVE'; position: absolute; font-family: var(--font-display); font-size: 300px; font-weight: 900; font-style: italic; color: rgba(255,255,255,0.025); top: 50%; left: 50%; transform: translate(-50%,-50%); white-space: nowrap; pointer-events: none; letter-spacing: -12px; }
-  .hero-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; position: relative; z-index: 1; }
-  .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 20px; }
-  .hero-eyebrow::before { content: ''; display: block; width: 24px; height: 1px; background: var(--gold); }
-  .hero h1 { font-family: var(--font-display); font-size: clamp(38px, 5vw, 58px); font-weight: 900; line-height: 1.06; color: var(--cream); letter-spacing: -1.5px; margin-bottom: 22px; }
-  .hero h1 em { font-style: italic; color: var(--gold-light); }
-  .hero-lead { font-size: 17px; color: rgba(251,252,252,.7); line-height: 1.85; font-weight: 300; max-width: 520px; margin-bottom: 36px; }
-  .hero-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-  .hero-right { display: flex; flex-direction: column; gap: 10px; }
-  .fact-card { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 16px 20px; display: flex; align-items: center; gap: 14px; }
-  .fc-icon { width: 40px; height: 40px; border-radius: 10px; background: rgba(45,161,235,.15); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
-  .fc-title { font-size: 14px; font-weight: 500; color: var(--cream); margin-bottom: 2px; }
-  .fc-desc { font-size: 12.5px; color: rgba(251,252,252,.55); line-height: 1.45; }
-  .fact-card.fee { border-color: rgba(45,161,235,.45); background: rgba(45,161,235,.1); }
-
-  /* EARLY-BIRD STRIP */
-  .strip { background: var(--gold); padding: 28px 40px; }
-  .strip-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-  .strip-text { font-family: var(--font-display); font-size: clamp(18px, 2.5vw, 26px); font-weight: 900; font-style: italic; color: #fff; line-height: 1.2; }
-  .strip-sub { font-size: 13.5px; color: #fff; font-weight: 500; margin-top: 4px; }
-  .is-late .only-early { display: none; }
-  html:not(.is-late) .only-late { display: none; }
-  .is-closed .only-late { display: none; }
-  html:not(.is-closed) .only-closed { display: none; }
-  .policy { background: #fff; border: 1px solid rgba(45,161,235,.25); border-radius: 16px; padding: 28px 30px; margin-top: 28px; }
-  .policy h3 { font-family: var(--font-display); font-size: 21px; font-weight: 900; color: var(--forest); margin-bottom: 8px; }
-  .policy > p { font-size: 14.5px; color: #3a4956; font-weight: 300; line-height: 1.8; margin-bottom: 12px; max-width: 70ch; }
-  .policy ul { list-style: none; }
-  .policy li { font-size: 14.5px; color: #3a4956; font-weight: 300; line-height: 1.75; padding: 10px 0 10px 22px; border-top: 1px solid rgba(21,34,48,.08); position: relative; }
-  .policy li::before { content: ''; position: absolute; left: 0; top: 21px; width: 10px; height: 2px; background: var(--gold); }
-  .policy li strong { font-weight: 600; color: var(--forest); }
-
-  /* DAYS */
-  .days-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 48px; }
-  .day-card { background: var(--cream); border: 1px solid rgba(45,161,235,.14); border-top: 3px solid var(--gold); border-radius: 14px; padding: 20px 16px; }
-  .day-num { font-size: 10.5px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
-  .day-title { font-family: var(--font-display); font-size: 17px; font-weight: 700; color: var(--forest); line-height: 1.25; margin-bottom: 8px; }
-  .day-desc { font-size: 13px; color: #3a4956; line-height: 1.65; font-weight: 300; }
-  .program-split { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: start; margin-bottom: 48px; }
-  .box { background: var(--cream); border: 1px solid rgba(45,161,235,.14); border-radius: 16px; padding: 30px 28px; }
-  .box h3 { font-family: var(--font-display); font-size: 21px; font-weight: 900; color: var(--forest); margin-bottom: 14px; }
-  .topic-list { list-style: none; }
-  .topic-list li { font-size: 14.5px; color: #3a4956; font-weight: 300; padding: 9px 0 9px 22px; border-bottom: 1px solid rgba(21,34,48,.07); position: relative; }
-  .topic-list li:last-child { border-bottom: none; }
-  .topic-list li::before { content: ''; position: absolute; left: 0; top: 19px; width: 10px; height: 1px; background: var(--gold); }
-  .topic-list strong { font-weight: 500; color: var(--forest); }
-  .rhythm { background: var(--forest); border-radius: 16px; padding: 30px 26px; }
-  .rhythm h3 { font-family: var(--font-display); font-size: 21px; font-weight: 900; color: var(--cream); margin-bottom: 6px; }
-  .rhythm-sub { font-size: 13.5px; color: rgba(251,252,252,.55); font-weight: 300; margin-bottom: 18px; }
-  .rhythm-row { display: flex; gap: 14px; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 13.5px; }
-  .rhythm-row:last-child { border-bottom: none; }
-  .rhythm-time { font-weight: 500; color: var(--gold-light); min-width: 112px; font-size: 12.5px; }
-  .rhythm-act { color: rgba(251,252,252,.82); font-weight: 300; }
-  .pillars-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-  .pillar-card { background: var(--cream); border: 1px solid rgba(45,161,235,.12); border-radius: 16px; padding: 26px 24px; }
-  .pc-icon { font-size: 26px; margin-bottom: 12px; }
-  .pc-title { font-family: var(--font-display); font-size: 19px; font-weight: 700; color: var(--forest); margin-bottom: 8px; }
-  .pc-body { font-size: 14px; color: #3a4956; line-height: 1.75; font-weight: 300; }
-
-  /* MENTORS */
-  .mentors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 22px; }
-  .mentor-card { background: var(--warm-white); border: 1px solid rgba(21,34,48,.08); border-radius: 18px; padding: 22px 22px 24px; display: flex; flex-direction: column; }
-  .mentor-frame { width: 100%; height: 270px; border-radius: 12px; overflow: hidden; margin-bottom: 18px; background: var(--forest); position: relative; }
-  .mentor-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; position: relative; z-index: 1; }
-  .mentor-initials { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-weight: 900; font-style: italic; font-size: 64px; color: rgba(255,255,255,.12); }
-  .mentor-name { font-family: var(--font-display); font-weight: 900; font-size: 20px; color: var(--forest); line-height: 1.2; }
-  .mentor-role { font-size: 12.5px; font-weight: 500; color: var(--gold); margin: 4px 0 14px; }
-  .mentor-bio p { font-size: 14px; color: #3a4956; line-height: 1.75; font-weight: 300; margin-bottom: 10px; }
-  .mentor-bio p:last-child { margin-bottom: 0; }
-  .mentor-tag { margin-top: auto; padding-top: 14px; font-size: 12.5px; font-weight: 500; color: var(--sage); border-top: 1px solid rgba(21,34,48,.08); }
-
-  /* INFO PACK */
-  .venue-banner { background: rgba(45,161,235,.09); border: 1px solid rgba(45,161,235,.4); border-radius: 16px; padding: 24px 26px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 24px; }
-  .venue-banner strong { display: block; font-family: var(--font-display); font-size: 18px; font-weight: 700; color: var(--forest); margin-bottom: 6px; }
-  .venue-banner p { font-size: 14.5px; color: #3a4956; font-weight: 300; max-width: 66ch; line-height: 1.75; }
-  .pack-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-  .pack-card { background: var(--cream); border: 1px solid rgba(45,161,235,.14); border-radius: 16px; padding: 26px 26px; }
-  .pack-card h3 { font-family: var(--font-display); font-size: 19px; font-weight: 700; color: var(--forest); margin-bottom: 12px; }
-  .pack-list { list-style: none; }
-  .pack-list li { font-size: 14px; color: #3a4956; font-weight: 300; padding: 8px 0 8px 22px; border-bottom: 1px solid rgba(21,34,48,.07); position: relative; line-height: 1.65; }
-  .pack-list li:last-child { border-bottom: none; }
-  .pack-list li::before { content: '✓'; position: absolute; left: 0; top: 8px; color: var(--gold); font-weight: 500; }
-  .pack-list.leave li::before { content: '✕'; color: #a94438; }
-  .pack-list strong { font-weight: 500; color: var(--forest); }
-
-  /* QUOTE STRIP */
-  .quote-strip { background: var(--forest); padding: 80px 40px; text-align: center; }
-  .qs-inner { max-width: 700px; margin: 0 auto; }
-  .qs-quote { font-family: var(--font-display); font-size: clamp(22px, 3vw, 30px); font-style: italic; color: var(--cream); line-height: 1.45; margin-bottom: 16px; }
-  .qs-attr { font-size: 12px; color: var(--gold-light); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; }
-
-  /* INVESTMENT */
-  .tiers { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 40px; }
-  .tier { background: #fff; border: 1.5px solid rgba(21,34,48,.1); border-radius: 18px; padding: 28px 28px 26px; position: relative; }
-  .tier.early { border-color: var(--gold); box-shadow: 0 10px 34px rgba(45,161,235,.14); }
-  .tier-badge { display: inline-block; font-size: 10.5px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; padding: 4px 12px; border-radius: 99px; margin-bottom: 14px; background: rgba(45,161,235,.14); color: #005da0; }
-  .tier.late .tier-badge { background: rgba(21,34,48,.07); color: var(--sage); }
-  .tier-price { font-family: var(--font-display); font-size: 42px; font-weight: 900; color: var(--forest); line-height: 1.05; }
-  .tier-when { font-size: 14px; color: #3a4956; margin: 8px 0 14px; font-weight: 500; }
-  .tier-note { font-size: 13.5px; color: #3a4956; font-weight: 300; line-height: 1.7; }
-  .is-late .tier.early { opacity: .55; box-shadow: none; border-color: rgba(21,34,48,.1); }
-  .is-late .tier.early .tier-price { text-decoration: line-through; }
-  .is-late .tier.late { border-color: var(--gold); box-shadow: 0 10px 34px rgba(45,161,235,.14); }
-  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 36px; }
-  .step { background: var(--cream); border: 1px solid rgba(45,161,235,.14); border-radius: 16px; padding: 22px 22px; }
-  .step-num { font-family: var(--font-display); font-size: 26px; font-weight: 900; font-style: italic; color: var(--gold); margin-bottom: 6px; }
-  .step-title { font-size: 15px; font-weight: 500; color: var(--forest); margin-bottom: 6px; }
-  .step-body { font-size: 13.5px; color: #3a4956; font-weight: 300; line-height: 1.7; }
-  .step-body strong { font-weight: 500; color: var(--forest); }
-  .care-note { background: var(--cream); border-left: 3px solid var(--gold); border-radius: 0 14px 14px 0; padding: 24px 28px; font-size: 15px; color: #3a4956; font-weight: 300; line-height: 1.8; }
-  .care-note strong { display: block; font-family: var(--font-display); font-size: 19px; font-weight: 700; color: var(--forest); margin-bottom: 8px; }
-  .care-note p + p { margin-top: 10px; }
-  .care-note a { color: var(--forest); font-weight: 500; }
-
-  /* FAQ */
-  details { border-bottom: 1px solid rgba(21,34,48,.12); padding: 18px 0; }
-  details:first-of-type { padding-top: 0; }
-  summary { font-family: var(--font-display); font-weight: 700; font-size: 18px; color: var(--forest); cursor: pointer; list-style: none; }
-  summary::-webkit-details-marker { display: none; }
-  summary::after { content: '+'; float: right; font-family: var(--font-body); font-size: 22px; color: var(--gold); }
-  details[open] summary::after { content: '–'; }
-  .faq-answer { margin-top: 12px; color: #3a4956; font-size: 15px; font-weight: 300; line-height: 1.8; max-width: 70ch; }
-  .faq-answer a { color: var(--forest); font-weight: 500; }
-
-  /* CTA FOOTER */
-  .cta-footer { background: var(--forest); padding: 96px 40px; text-align: center; position: relative; overflow: hidden; }
-  .cta-footer::before { content: 'THRIVE'; position: absolute; font-family: var(--font-display); font-size: 220px; font-weight: 900; font-style: italic; color: rgba(255,255,255,.03); top: 50%; left: 50%; transform: translate(-50%,-50%); white-space: nowrap; pointer-events: none; letter-spacing: -8px; }
-  .cta-footer h2 { font-family: var(--font-display); font-size: clamp(30px, 5vw, 50px); font-weight: 900; font-style: italic; color: var(--cream); line-height: 1.15; margin-bottom: 16px; position: relative; }
-  .cta-footer h2 span { color: var(--gold-light); }
-  .cta-footer p { font-size: 16px; color: rgba(251,252,252,.62); line-height: 1.75; max-width: 500px; margin: 0 auto 34px; font-weight: 300; position: relative; }
-  .cta-row { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; position: relative; }
-  .verse-footer { margin-top: 40px; font-size: 13px; font-style: italic; color: rgba(251,252,252,.32); position: relative; }
-
-  /* FOOTER */
-  footer { background: var(--forest); border-top: 1px solid rgba(255,255,255,.06); padding: 40px 40px 28px; }
-  .footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 40px; margin-bottom: 40px; }
-  .footer-logo { font-family: var(--font-display); font-size: 24px; font-weight: 900; color: var(--cream); letter-spacing: -.5px; margin-bottom: 10px; text-decoration: none; display: inline-block; }
-  .footer-logo span { color: var(--gold); }
-  .footer-brand p { font-size: 13px; color: rgba(251,252,252,.42); line-height: 1.7; font-weight: 300; max-width: 230px; }
-  .footer-col h4 { font-size: 11px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 14px; }
-  .footer-col a, .footer-col span { display: block; font-size: 13px; color: rgba(251,252,252,.5); text-decoration: none; margin-bottom: 8px; transition: color .2s; }
-  .footer-col a:hover { color: var(--cream); }
-  .footer-bottom { border-top: 1px solid rgba(255,255,255,.06); padding-top: 20px; max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-  .footer-verse { font-size: 12px; font-style: italic; color: rgba(251,252,252,.28); }
-  .footer-email { font-size: 12px; color: rgba(251,252,252,.38); text-decoration: none; }
-  .footer-email:hover { color: var(--gold-light); }
-
-  @media (max-width: 960px) {
-    .hero-inner { grid-template-columns: 1fr; gap: 40px; }
-    .days-grid { grid-template-columns: 1fr 1fr; }
-    .program-split, .pack-grid, .tiers, .steps, .pillars-grid { grid-template-columns: 1fr; }
+  /* ---- shared type patterns ---- */
+  .section-label{
+    font-family:var(--font-caption);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--med-blue);margin-bottom:16px;display:flex;align-items:center;gap:10px;
   }
-  @media (max-width: 800px) {
-    nav { padding: 14px 20px; }
-    .nav-links { display: none; }
-    .hero { padding: 112px 20px 60px; }
-    .section { padding: 64px 20px; }
-    .strip { padding: 24px 20px; }
-    .days-grid { grid-template-columns: 1fr; }
-    .quote-strip, .cta-footer { padding: 64px 20px; }
-    .footer-inner { grid-template-columns: 1fr 1fr; gap: 28px; }
-    footer { padding: 40px 20px 24px; }
-    .footer-bottom { flex-direction: column; align-items: flex-start; }
+  .section-label::before{content:"";display:block;width:22px;height:2px;background:var(--med-blue);}
+  .section-label.on-dark{color:var(--cyan);}
+  .section-label.on-dark::before{background:var(--cyan);}
+  .section-heading{
+    font-family:var(--font-display);font-weight:900;line-height:1.15;letter-spacing:-.01em;
+    color:var(--dark-blue);font-size:clamp(26px,3.4vw,38px);margin-bottom:16px;
   }
+  .section-heading em{font-family:var(--font-quote);font-style:italic;font-weight:400;color:var(--med-blue);}
+  .section-heading.on-dark{color:var(--white);}
+  .section-heading.on-dark em{color:var(--cyan);}
+  .section-sub{font-size:16.5px;color:#3a4956;max-width:56ch;margin-bottom:48px;}
+  .section-sub.on-dark{color:rgba(255,255,255,.72);}
+
+  .btn-primary,.btn-outline,.btn-inverse{
+    display:inline-block;font-family:var(--font-caption);font-weight:700;font-size:15px;
+    padding:15px 28px;border-radius:99px;text-decoration:none;transition:all .15s ease;
+  }
+  .btn-primary{background:var(--dark-blue);color:var(--white);}
+  .btn-primary:hover{background:#00477a;}
+  .btn-outline{background:transparent;color:var(--ink);border:1.5px solid #c7cdd1;}
+  .btn-outline:hover{border-color:var(--dark-blue);color:var(--dark-blue);}
+  .btn-inverse{background:var(--white);color:var(--dark-blue);}
+  .btn-inverse:hover{background:var(--cyan);}
+
+  /* ---- NAV ---- */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;
+    padding:16px 40px;background:rgba(251,252,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(0,93,160,.1);
+  }
+  .nav-logo{font-family:var(--font-display);font-size:20px;font-weight:900;color:var(--dark-blue);text-decoration:none;letter-spacing:-.02em;}
+  .nav-logo span{color:var(--med-blue);}
+  .nav-links{display:flex;align-items:center;gap:28px;}
+  .nav-links a{font-family:var(--font-caption);font-size:13.5px;font-weight:600;color:#3a4956;text-decoration:none;}
+  .nav-links a:hover{color:var(--dark-blue);}
+  .nav-cta{background:var(--dark-blue);color:var(--white);font-family:var(--font-caption);font-size:13.5px;font-weight:700;padding:10px 22px;border-radius:99px;text-decoration:none;}
+  .nav-cta:hover{background:#00477a;}
+
+  /* ---- HERO ---- */
+  .hero{background:var(--ink);padding:150px 0 88px;position:relative;overflow:hidden;}
+  .hero::before{
+    content:'THRIVE';position:absolute;font-family:var(--font-display);font-weight:900;font-size:260px;
+    color:rgba(255,255,255,.04);top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;
+    pointer-events:none;letter-spacing:-.05em;
+  }
+  .hero-inner{position:relative;z-index:1;max-width:640px;}
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-family:var(--font-caption);font-size:12px;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--cyan);margin-bottom:22px;
+  }
+  .hero-eyebrow::before{content:"";display:block;width:24px;height:2px;background:var(--cyan);}
+  .hero h1{
+    font-family:var(--font-display);font-weight:900;font-size:clamp(34px,5vw,52px);line-height:1.14;
+    color:var(--white);letter-spacing:-.01em;margin-bottom:22px;
+  }
+  .hero h1 em{font-family:var(--font-quote);font-style:italic;font-weight:400;color:var(--cyan);}
+  .hero-lead{font-size:18px;color:rgba(255,255,255,.78);max-width:52ch;margin-bottom:36px;}
+  .hero-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:48px;}
+  .hero-actions .btn-primary{background:var(--cyan);color:var(--ink);}
+  .hero-actions .btn-primary:hover{background:var(--white);}
+  .hero-actions .btn-outline{color:var(--white);border-color:rgba(255,255,255,.3);}
+  .hero-actions .btn-outline:hover{border-color:var(--white);color:var(--white);background:rgba(255,255,255,.08);}
+
+  .hero-facts{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid rgba(255,255,255,.16);}
+  .fact{flex:1 1 140px;padding:18px 20px 4px 0;border-right:1px solid rgba(255,255,255,.16);}
+  .fact:last-child{border-right:none;}
+  .fact-label{font-family:var(--font-caption);font-size:12px;color:rgba(255,255,255,.5);margin-bottom:6px;}
+  .fact-value{font-family:var(--font-display);font-size:16.5px;font-weight:700;color:var(--white);}
+
+  /* ---- MISSION STRIP ---- */
+  .mission-strip{background:var(--dark-blue);padding:32px 0;}
+  .mission-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;}
+  .ms-text{font-family:var(--font-quote);font-style:italic;font-size:clamp(18px,2.3vw,24px);color:var(--white);line-height:1.3;max-width:46ch;}
+  .ms-sub{font-family:var(--font-caption);font-size:13px;color:rgba(255,255,255,.8);margin-top:8px;}
+
+  /* ---- PILLARS ---- */
+  .pillars-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .pillar-card{background:var(--white);border:1px solid #e2e6e8;border-radius:14px;padding:26px 24px;}
+  .pc-icon{font-size:24px;margin-bottom:12px;}
+  .pc-title{font-family:var(--font-display);font-weight:700;font-size:16.5px;color:var(--dark-blue);margin-bottom:8px;}
+  .pc-body{font-size:15px;color:#3a4956;line-height:1.7;}
+
+  /* ---- GLANCE (dark strip w/ cards) ---- */
+  .band-dark{background:var(--ink);}
+  .glance-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px;}
+  .gc-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:22px 20px;}
+  .gc-pill{
+    display:inline-block;font-family:var(--font-caption);font-size:10px;font-weight:700;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--cyan);background:rgba(143,235,255,.12);border:1px solid rgba(143,235,255,.25);
+    padding:3px 10px;border-radius:99px;margin-bottom:12px;
+  }
+  .gc-icon{font-size:22px;margin-bottom:10px;}
+  .gc-title{font-family:var(--font-display);font-weight:700;font-size:15.5px;color:var(--white);margin-bottom:6px;}
+  .gc-body{font-size:13.5px;color:rgba(255,255,255,.65);line-height:1.6;}
+
+  /* ---- QUOTE STRIP ---- */
+  .quote-strip{background:var(--gray);padding:80px 0;text-align:center;}
+  .qs-inner{max-width:680px;margin:0 auto;padding:0 24px;}
+  .qs-quote{font-family:var(--font-quote);font-style:italic;font-size:clamp(22px,3vw,28px);color:var(--dark-blue);line-height:1.45;margin-bottom:16px;}
+  .qs-attr{font-family:var(--font-caption);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#66747f;}
+
+  /* ---- PRICE CARD ---- */
+  .price-card{background:var(--white);border:1px solid #e2e6e8;border-radius:16px;overflow:hidden;max-width:640px;}
+  .price-header{background:var(--dark-blue);padding:32px 32px 26px;}
+  .price-num{font-family:var(--font-display);font-weight:900;font-size:38px;color:var(--white);}
+  .price-tag{font-family:var(--font-caption);font-size:13px;color:rgba(255,255,255,.7);margin-top:4px;}
+  .price-body{padding:26px 32px 30px;}
+  .price-body p{font-size:15.5px;color:#3a4956;margin-bottom:20px;}
+  .scholarship-note{background:var(--bg);border-left:4px solid var(--cyan);padding:16px 20px;font-size:14.5px;color:#3a4956;border-radius:0 8px 8px 0;}
+
+  /* ---- FAQ ---- */
+  details{border-bottom:1px solid #d3d8db;padding:18px 0;}
+  details:first-of-type{padding-top:0;}
+  summary{font-family:var(--font-display);font-weight:700;font-size:16px;color:var(--dark-blue);cursor:pointer;list-style:none;}
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";float:right;font-size:20px;color:var(--med-blue);}
+  details[open] summary::after{content:"–";}
+  .faq-answer{margin-top:12px;color:#3a4956;font-size:15px;max-width:60ch;}
+
+  /* ---- CTA FOOTER ---- */
+  .cta-footer{background:var(--ink);padding:100px 0;text-align:center;position:relative;overflow:hidden;}
+  .cta-footer::before{
+    content:'THRIVE';position:absolute;font-family:var(--font-display);font-weight:900;font-size:200px;
+    color:rgba(255,255,255,.035);top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;
+    pointer-events:none;letter-spacing:-.05em;
+  }
+  .cta-footer-inner{position:relative;z-index:1;padding:0 24px;}
+  .cta-footer h2{font-family:var(--font-display);font-weight:900;font-size:clamp(26px,4vw,36px);color:var(--white);max-width:20ch;margin:0 auto 16px;line-height:1.2;}
+  .cta-footer h2 span{font-family:var(--font-quote);font-style:italic;font-weight:400;color:var(--cyan);}
+  .cta-footer p{font-size:16.5px;color:rgba(255,255,255,.72);max-width:48ch;margin:0 auto 32px;}
+  .verse-footer{margin-top:36px;font-family:var(--font-quote);font-style:italic;font-size:14px;color:rgba(255,255,255,.4);}
+
+  /* ---- FOOTER ---- */
+  footer{background:var(--white);border-top:1px solid #e2e6e8;padding:48px 0 28px;}
+  .footer-inner{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px;margin-bottom:36px;}
+  .footer-logo{font-family:var(--font-display);font-weight:900;font-size:20px;color:var(--dark-blue);margin-bottom:10px;}
+  .footer-logo span{color:var(--med-blue);}
+  .footer-brand p{font-family:var(--font-caption);font-size:13px;color:#66747f;line-height:1.7;max-width:240px;}
+  .footer-col h4{font-family:var(--font-caption);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--med-blue);margin-bottom:14px;}
+  .footer-col a,.footer-col span{display:block;font-family:var(--font-caption);font-size:13.5px;color:#3a4956;text-decoration:none;margin-bottom:8px;}
+  .footer-col a:hover{color:var(--dark-blue);}
+  .footer-bottom{border-top:1px solid #e2e6e8;padding-top:20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+  .footer-verse{font-family:var(--font-caption);font-size:12.5px;color:#8a97a1;}
+  .footer-email{font-family:var(--font-caption);font-size:12.5px;color:#8a97a1;text-decoration:none;}
+  .footer-email:hover{color:var(--dark-blue);}
+
+  @media(max-width:800px){
+    .wrap{padding:0 22px;}
+    nav{padding:14px 20px;}
+    .nav-links{display:none;}
+    .hero{padding:120px 0 64px;}
+    .band{padding:64px 0;}
+    .mission-inner{flex-direction:column;align-items:flex-start;}
+    .pillars-grid{grid-template-columns:1fr;}
+    .glance-cards{grid-template-columns:1fr;}
+    .fact{flex:1 1 45%;padding-bottom:14px;}
+    .price-header,.price-body{padding-left:22px;padding-right:22px;}
+    .footer-inner{grid-template-columns:1fr 1fr;}
+    .footer-bottom{flex-direction:column;align-items:flex-start;}
+  }
+  .bc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .bc-grid .price-card{max-width:none;display:flex;flex-direction:column;}
+  .bc-grid .price-body{flex:1;display:flex;flex-direction:column;}
+  .bc-grid .price-body .btn-primary{align-self:flex-start;margin-top:auto;}
+  .price-header .price-num{font-size:30px;}
+  .bc-topics{font-size:14.5px;color:#3a4956;margin-bottom:22px;}
+  .bc-topics strong{color:var(--dark-blue);}
+  @media(max-width:900px){.bc-grid{grid-template-columns:1fr;}}
+
+  /* ===== LOGO ===== */
+  .nav-logo, .footer-logo { display: inline-flex; align-items: center; gap: 10px; }
+  .nav-logo img { height: 36px; width: auto; display: block; }
+  .footer-logo img { height: 30px; width: auto; display: block; }
 </style>
 </head>
 <body>
 
 <nav>
-  <a class="nav-logo" href="index.html">Thrive<span>.</span></a>
+  <a class="nav-logo" href="index.html"><img src="thrive-icon.png" alt="">Thrive<span>.</span></a>
   <div class="nav-links">
-    <a href="about.html">About</a>
-    <a href="programmes.html">Programmes</a>
-    <a class="active" href="bootcampreserve.html">Bootcamps</a>
-    <a href="resources.html">Resources</a>
-    <a href="coach.html">Meet the Coach</a>
+    <a href="#bootcamps">The Bootcamps</a>
+    <a href="#program">The Week</a>
+    <a href="#faq">FAQ</a>
+    <a href="index.html">About Thrive</a>
   </div>
-  <a class="nav-cta" href="https://form.jotform.com/262450461253047" target="_blank" rel="noopener">Reserve a Spot</a>
+  <a class="nav-cta" href="https://form.jotform.com/262450728283056" target="_blank" rel="noopener">Register interest</a>
 </nav>
 
 <!-- ================= HERO ================= -->
 <section class="hero" id="top">
-  <div class="hero-inner">
-    <div>
-      <div class="hero-eyebrow">Teen Bootcamp · High schoolers, ages 14–18</div>
-      <h1>Five days of mentors, real talk, and decisions that <em>last.</em></h1>
-      <p class="hero-lead">A residential bootcamp at Joy Homestay in Nkoroi, Kajiado, built around Scripture, mentors who actually listen, and honest conversation about identity, friendships, family, and the choices that shape your future.</p>
+  <div class="wrap">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">Thrive Bootcamps · Teens 14–18 · Young adults 19–26</div>
+      <h1>A week of mentors, real talk, and decisions that <em>last.</em></h1>
+      <p class="hero-lead">Residential bootcamps built around Scripture, mentors who listen, and honest conversation: the kind that shapes how you make decisions for the rest of your life. Our first Teen Bootcamp is done. Register your interest for the next one.</p>
       <div class="hero-actions">
-        <a class="btn-gold" href="https://form.jotform.com/262450461253047" target="_blank" rel="noopener">Reserve a spot</a>
-        <a class="btn-outline" href="#info-pack">What parents need to know</a>
+        <a class="btn-primary" href="https://form.jotform.com/262450728283056" target="_blank" rel="noopener">Register your interest</a>
+        <a class="btn-outline" href="#bootcamps">See both bootcamps</a>
       </div>
-    </div>
-    <div class="hero-right">
-      <div class="fact-card"><div class="fc-icon">🗓️</div><div><div class="fc-title">Sunday 29 Nov – Thursday 3 Dec 2026</div><div class="fc-desc">Arrive from 2:00 PM on Day 1. Check-out after the closing lunch on Day 5.</div></div></div>
-      <div class="fact-card"><div class="fc-icon">📍</div><div><div class="fc-title">Joy Homestay, Nkoroi, Kajiado</div><div class="fc-desc">A secure residential home. Exact pin shared with registered families.</div></div></div>
-      <div class="fact-card"><div class="fc-icon">🤝</div><div><div class="fc-title">Mentor groups of 6–8</div><div class="fc-desc">Every camper walks the week with the same small group and mentor.</div></div></div>
-      <div class="fact-card fee"><div class="fc-icon">💛</div><div>
-        <div class="fc-title only-early">KES 7,000 until Wednesday 25 November</div>
-        <div class="fc-title only-late">KES 10,000 late registration fee</div>
-        <div class="fc-title only-closed">Registration has closed</div>
-        <div class="fc-desc only-early">Rises to KES 10,000 from Thursday 26 November. Registration closes Friday 27 November.</div>
-        <div class="fc-desc only-late">The early fee closed on 25 November. Registration closes 6:00 PM, Friday 27 November.</div>
-        <div class="fc-desc only-closed">Message us on WhatsApp to ask about a waiting-list place or the next bootcamp.</div>
-      </div></div>
+      <div class="hero-facts">
+        <div class="fact"><div class="fact-label">Teen Bootcamp</div><div class="fact-value">Next dates to be agreed</div></div>
+        <div class="fact"><div class="fact-label">Young Adult Bootcamp</div><div class="fact-value">Being planned</div></div>
+        <div class="fact"><div class="fact-label">Length</div><div class="fact-value">5 days, 4 nights</div></div>
+        <div class="fact"><div class="fact-label">First camp, 2026</div><div class="fact-value">19 teens took part</div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= EARLY-BIRD STRIP ================= -->
-<div class="strip" id="earlybird">
-  <div class="strip-inner">
+<!-- ================= MISSION STRIP ================= -->
+<div class="mission-strip">
+  <div class="wrap mission-inner">
     <div>
-      <div class="strip-text only-early">Register and pay by Wednesday 25 November: KES 7,000.</div>
-      <div class="strip-text only-late">Late registration is open: KES 10,000.</div>
-      <div class="strip-text only-closed">Registration for the Teen Bootcamp has closed.</div>
-      <div class="strip-sub only-early">From Thursday 26 November the fee is KES 10,000, and registration closes on Friday 27 November. <span id="daysLeft"></span></div>
-      <div class="strip-sub only-late">Registration closes at 6:00 PM on Friday 27 November. Places are limited, so please register soon.</div>
-      <div class="strip-sub only-closed">Message us on WhatsApp to ask about a waiting-list place or the next bootcamp.</div>
+      <div class="ms-text">“This isn’t a retreat you attend. It’s a week of conversations that change how you decide.”</div>
+      <div class="ms-sub">Every camper gets a mentor and a small group for the whole week.</div>
     </div>
-    <a class="btn-white" href="https://form.jotform.com/262450461253047" target="_blank" rel="noopener">Reserve a spot</a>
+    <a class="btn-inverse" href="https://form.jotform.com/262450728283056" target="_blank" rel="noopener">Register interest →</a>
   </div>
 </div>
 
-<!-- ================= PROGRAMME ================= -->
-<section class="section" id="program">
-  <div class="inner">
-    <div class="section-label">What the week looks like</div>
-    <h2 class="section-heading">Structured, immersive, and built for <em>growth.</em></h2>
-    <p class="section-sub">From Sunday afternoon (29 Nov) to Thursday lunch (3 Dec), every day weaves together Scripture, emotional intelligence, physical discipline, and real community.</p>
-
-    <div class="days-grid">
-      <div class="day-card"><div class="day-num">Day 1 · Sun 29 Nov</div><div class="day-title">Arrival &amp; Identity</div><div class="day-desc">Check-in, cabin team-building, a Self-Awareness Snapshot, and the evening session <em>Who Does God Say I Am?</em></div></div>
-      <div class="day-card"><div class="day-num">Day 2 · Mon 30 Nov</div><div class="day-title">Mind &amp; Emotions</div><div class="day-desc">Guarding the mind, an Emotional Intelligence workshop, Laws of the Mind, self-awareness circles, and a goal-setting seminar.</div></div>
-      <div class="day-card"><div class="day-num">Day 3 · Tue 1 Dec</div><div class="day-title">Relationships &amp; Service</div><div class="day-desc">Family, biblical friendships, God's design for dating and romance, and an afternoon community service project.</div></div>
-      <div class="day-card"><div class="day-num">Day 4 · Wed 2 Dec</div><div class="day-title">Digital Life &amp; Stewardship</div><div class="day-desc">Challenge course, freedom from addictions, scrolling with purpose, money and stewardship, one-to-one mentor check-ins.</div></div>
-      <div class="day-card"><div class="day-num">Day 5 · Thu 3 Dec</div><div class="day-title">Purity &amp; Commissioning</div><div class="day-desc">Sunrise prayer walk, legacy service task, the sexuality and purity session, grace circle, commissioning, and closing lunch.</div></div>
-    </div>
-
-    <div class="program-split">
-      <div class="box">
-        <h3>Core curriculum</h3>
-        <ul class="topic-list">
-          <li><strong>Identity:</strong> who does God say I am?</li>
-          <li><strong>Friendships:</strong> healthy and unhealthy peers</li>
-          <li><strong>Family:</strong> from conflict to connection at home</li>
-          <li><strong>Emotional intelligence:</strong> triggers, feelings, and self-control</li>
-          <li><strong>Social media and the mind:</strong> guarding your thoughts, scrolling with purpose</li>
-          <li><strong>Dating and romance:</strong> red flags, green flags, and rejection</li>
-          <li><strong>Sexuality and personal safety:</strong> God's design, purity, and preventing abuse</li>
-          <li><strong>Life skills and stewardship:</strong> time, hygiene, etiquette, and money</li>
-          <li><strong>Faith and feeling:</strong> a daily walk with Christ that lasts</li>
-        </ul>
+<!-- ================= TWO BOOTCAMPS ================= -->
+<section class="band" id="bootcamps">
+  <div class="wrap">
+    <div class="section-label">Two bootcamps</div>
+    <h2 class="section-heading">One for high school. One for <em>campus and beyond.</em></h2>
+    <p class="section-sub">We’re setting dates now. One short form covers both: tell us which bootcamp you’re interested in and you’ll be first to hear when dates, venue and fees are confirmed.</p>
+    <div class="bc-grid">
+      <div class="price-card">
+        <div class="price-header">
+          <div class="price-num">Teen Bootcamp</div>
+          <div class="price-tag">Ages 14–18 · Next dates to be agreed</div>
+        </div>
+        <div class="price-body">
+          <p>Our first Teen Bootcamp ran from 29 November to 3 December 2026 in Nkoroi, Kajiado. Nineteen teens spent five days with mentors, in small groups and in honest conversation, and many asked for it to be longer.</p>
+          <p class="bc-topics"><strong>The week covers</strong> identity, emotions and the mind, family, friendships, dating, social media, addictions, money and purity, with community service and a commissioning to close.</p>
+          <a class="btn-primary" href="https://form.jotform.com/262450728283056" target="_blank" rel="noopener">Register interest</a>
+        </div>
       </div>
-      <div class="rhythm">
-        <h3>The daily rhythm</h3>
-        <p class="rhythm-sub">Early nights and active mornings protect deep rest and keep minds sharp (Days 2–4).</p>
-        <div class="rhythm-row"><div class="rhythm-time">5:00 – 6:00 AM</div><div class="rhythm-act">Wake up, Personal devotion and emotion check-in journal</div></div>
-        <div class="rhythm-row"><div class="rhythm-time">6:00 – 6:45 AM</div><div class="rhythm-act">Productive work: camp chores and grounds</div>
-        </div> <div class="rhythm-row"><div class="rhythm-time">6:45 – 7:30 AM</div><div class="rhythm-act">Work-out, challenge course</div></div>
-        <div class="rhythm-row"><div class="rhythm-time">7:30 – 8:30 AM</div><div class="rhythm-act">Breakfast</div></div>
-        <div class="rhythm-row"><div class="rhythm-time">8:30 AM – 1:00 PM</div><div class="rhythm-act">Teaching sessions and mentor small groups</div></div>
-        <div class="rhythm-row"><div class="rhythm-time">1:00 – 2:30 PM</div><div class="rhythm-act">Lunch and a quiet rest hour</div></div>
-        <div class="rhythm-row"><div class="rhythm-time">2:30 – 3:15 PM</div><div class="rhythm-act">Productive work: practical life skills</div></div>
-        <div class="rhythm-row"><div class="rhythm-time">3:15 – 6:30 PM</div><div class="rhythm-act">Afternoon sessions and mentor check-ins</div></div>
-        <div class="rhythm-row"><div class="rhythm-time">6:30 – 9:00 PM</div><div class="rhythm-act">Dinner, worship, campfire, cabin devotions</div></div>
-        <div class="rhythm-row"><div class="rhythm-time">9:00 PM</div><div class="rhythm-act">Lights out</div></div>
+      <div class="price-card">
+        <div class="price-header">
+          <div class="price-num">Young Adult Bootcamp</div>
+          <div class="price-tag">Ages 19–26 · Being planned, dates to be agreed</div>
+        </div>
+        <div class="price-body">
+          <p>Five days for campus-age young adults and those just beyond it, with mentors who have walked the road a little further and peers asking the same questions.</p>
+          <p class="bc-topics"><strong>The week covers</strong> purpose, careers, money, relationships, addictions, mental health and the decisions that shape the next decade.</p>
+          <a class="btn-primary" href="https://form.jotform.com/262450728283056" target="_blank" rel="noopener">Register interest</a>
+        </div>
       </div>
     </div>
+  </div>
+</section>
 
+<!-- ================= PILLARS ================= -->
+<section class="band band-alt" id="program">
+  <div class="wrap">
+    <div class="section-label">What the week is built to do</div>
+    <h2 class="section-heading">Four ways we walk with <em>you.</em></h2>
+    <p class="section-sub">Built to meet you where you are, and move you toward who you’re made to be.</p>
     <div class="pillars-grid">
-      <div class="pillar-card"><div class="pc-icon">🙏</div><div class="pc-title">Spiritual</div><div class="pc-body">Morning devotions, Scripture-grounded teaching, worship and prayer, and a commissioning ceremony on the final day.</div></div>
-      <div class="pillar-card"><div class="pc-icon">🧠</div><div class="pc-title">Mentorship and mind</div><div class="pc-body">The heart of the week: mentor small groups, emotional intelligence, journaling, and one-to-one check-ins for the honest conversations that shape how you decide.</div></div>
-      <div class="pillar-card"><div class="pc-icon">💪</div><div class="pc-title">Physical</div><div class="pc-body">Sunrise hikes, a personal challenge course, community service, and daily productive work: real chores and real skills.</div></div>
-      <div class="pillar-card"><div class="pc-icon">🔥</div><div class="pc-title">Social</div><div class="pc-body">Real friendships made face to face: cabin “families”, shared meals, and campfire testimonies, with phones safely stored so conversation gets your full attention.</div></div>
+      <div class="pillar-card">
+        <div class="pc-icon">🤝</div>
+        <div class="pc-title">Mentorship</div>
+        <div class="pc-body">The heart of the week: a mentor and a small group built for the honest conversations that shape how you’ll actually decide things, not just talk about them.</div>
+      </div>
+      <div class="pillar-card">
+        <div class="pc-icon">🙏</div>
+        <div class="pc-title">Spiritual</div>
+        <div class="pc-body">Daily teaching, worship and prayer, grounded in Scripture and carried into your mentor small group.</div>
+      </div>
+      <div class="pillar-card">
+        <div class="pc-icon">💪</div>
+        <div class="pc-title">Physical</div>
+        <div class="pc-body">Sunrise workouts, hikes and daily productive work: real chores and skills, not games or tournaments.</div>
+      </div>
+      <div class="pillar-card">
+        <div class="pc-icon">🔥</div>
+        <div class="pc-title">Social</div>
+        <div class="pc-body">Real friendships, built face to face. The kind that’s hard to grow when everyone’s looking at a screen.</div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= MENTORS ================= -->
-<section class="section cream" id="mentors">
-  <div class="inner">
-    <div class="section-label">Who will walk with your teen</div>
-    <h2 class="section-heading">Meet the <em>mentors.</em></h2>
-    <p class="section-sub">Every camper joins a small group led by experienced mentors who love God and know how to listen, challenge, and encourage young people.</p>
-    <div class="mentors-grid">
-
-      <div class="mentor-card">
-        <div class="mentor-frame"><div class="mentor-initials">FG</div><img src="Faith%20Gor.jpeg" alt="Portrait of Faith Gor" onerror="this.style.display='none'"></div>
-        <div class="mentor-name">Faith Gor</div>
-        <div class="mentor-role">Counselling Psychologist · Child &amp; Adolescent Therapist · Mentor</div>
-        <div class="mentor-bio">
-          <p>Faith is a Counselling Psychologist, Child &amp; Adolescent therapist, and mentor who blends psychology, lived experience, and a warm, faith-based approach to help young people navigate identity, emotions, relationships, and life choices without judgement.</p>
-          <p>Having supported individuals through trauma, grief, and life transitions, and partnered with parents to strengthen connection at home, she makes mental health practical and accessible. Her guiding belief is simple: teens don't need perfect adults, just present ones willing to listen and walk alongside them.</p>
-        </div>
-        <div class="mentor-tag">Focus: child and adolescent therapy, emotional health, parent–teen connection</div>
-      </div>
-
-      <div class="mentor-card">
-        <div class="mentor-frame"><div class="mentor-initials">JO</div><img src="janetoyende.JPG" alt="Portrait of Janet Oyende-Kariuki" onerror="this.style.display='none'"></div>
-        <div class="mentor-name">Janet Oyende-Kariuki</div>
-        <div class="mentor-role">Communications, PR &amp; Alumni Engagement · Youth Mentor</div>
-        <div class="mentor-bio">
-          <p>Janet is passionate about helping young people discover who they are in Christ and live with purpose, believing every teen has unique gifts, a meaningful calling, and the potential to make a difference right where they are.</p>
-          <p>She serves at the Adventist University of Africa in communications, public relations, and alumni engagement, bringing a background in Information Technology and ICT for Development, university teaching, mentorship programme design, and community leadership.</p>
-          <p>Away from work, Janet enjoys meaningful conversations, photography, hiking, outreach missions, and spending time with young people.</p>
-        </div>
-        <div class="mentor-tag">Focus: identity in Christ, purpose, servant leadership</div>
-      </div>
-
-      <div class="mentor-card">
-        <div class="mentor-frame"><div class="mentor-initials">JK</div><img src="Joseph%20Kongoro%20Portrait.jpg" alt="Portrait of Joseph Kongoro" onerror="this.style.display='none'"></div>
-        <div class="mentor-name">Joseph Kongoro</div>
-        <div class="mentor-role">Ordained Elder · Managing Partner, Verge Advisory Partners LLP</div>
-        <div class="mentor-bio">
-          <p>Joseph loves God deeply and wants to live his life entirely for Him across work, community, and home. An ordained elder and passionate youth mentor, he serves as Managing Partner of Verge Advisory Partners LLP (formerly a manager at Ernst &amp; Young) and has previously served on the Board of eMentoring Africa and with Aiducation International – Kenya.</p>
-          <p>He is married with two children, and enjoys meeting people, nature walks, and swimming.</p>
-        </div>
-        <div class="mentor-tag">Focus: career, life, spirituality, relationships, money</div>
-      </div>
-
-      <div class="mentor-card">
-        <div class="mentor-frame"><div class="mentor-initials">MM</div><img src="Migok%20Musawo%20Portrait.jpeg" alt="Portrait of Migok Misawo" onerror="this.style.display='none'"></div>
-        <div class="mentor-name">Migok Misawo</div>
-        <div class="mentor-role">Counselling Practitioner · Certified Clarity 4D Coach</div>
-        <div class="mentor-bio">
-          <p>Migok brings a decade of experience mentoring, training, and empowering individuals, especially teenagers and families, with postgraduate training in Psychology, counselling, emotional intelligence, and Clarity 4D communication coaching.</p>
-          <p>He specialises in childhood trauma healing, substance-use and addiction recovery, grief and loss, child therapy, parent–child reconciliation, healthy relationships, and behaviour change rooted in Christ.</p>
-        </div>
-        <div class="mentor-tag">Focus: emotional wellbeing, healing, behaviour change</div>
-      </div>
-
-      <div class="mentor-card">
-        <div class="mentor-frame"><div class="mentor-initials">JT</div><img src="JamesTheuri.jpg" alt="Portrait of James Theuri" onerror="this.style.display='none'"></div>
-        <div class="mentor-name">James Theuri</div>
-        <div class="mentor-role">Youth Mentor</div>
-        <div class="mentor-bio">
-          <p>James Theuri (JT) is a Credentialed Missionary in the Seventh-day Adventist Church. He has a great interest in the training of young people, especially through mentorship. He believes in the pursuit of the ideal as defined in God's holy Word.
-James is married to Pauline, with whom they are blessed with two beautiful daughters - Paula and Paola.</p>
-        </div>
-        <div class="mentor-tag">Thrive mentorship team</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ================= INFO PACK ================= -->
-<section class="section" id="info-pack">
-  <div class="inner">
-    <div class="section-label">For parents and campers</div>
-    <h2 class="section-heading">Everything you need to <em>know.</em></h2>
-    <p class="section-sub">Where we'll be, how check-in works, how we keep every camper safe, and what to pack.</p>
-
-    <div class="venue-banner">
-      <div>
-        <strong>📍 The venue and your teen's safety</strong>
-        <p>We are hosting at Joy Homestay, a secure residential home in Nkoroi, Kajiado, ideal for a focused small-group week. Every camper is closely supervised by mentors, phones are kept safe in our “Phone Hotel”, and families receive a camp-office number that is answered at any hour.</p>
-      </div>
-      <a class="btn-gold" href="https://form.jotform.com/262450461253047" target="_blank" rel="noopener">Reserve a spot</a>
-    </div>
-
-    <div class="pack-grid">
-      <div class="pack-card">
-        <h3>Arrival, check-out and meals</h3>
-        <ul class="pack-list">
-          <li><strong>Venue:</strong> Joy Homestay, a residential home in Nkoroi, Kajiado.</li>
-          <li><strong>Drop-off:</strong> we will confirm the drop-off point, any group transport, and the exact pin with registered families before camp.</li>
-          <li><strong>Check-in:</strong> Day 1, Sunday 29 November 2026, from 2:00 PM.</li>
-          <li><strong>Check-out:</strong> Day 5, Thursday 3 December 2026, after the closing lunch, from 1:45 PM.</li>
-          <li><strong>Meals:</strong> 12 vegetarian meals, from Day 1 dinner to Day 5 lunch: a hearty breakfast, a medium lunch, and a light dinner, at least five hours apart.</li>
-          <li><strong>Special diets:</strong> allergies and dietary needs shared at registration are catered for.</li>
-          <li><strong>Rooms:</strong> separate boys' and girls' rooms, with mentor small groups of 6–8.</li>
-        </ul>
-      </div>
-      <div class="pack-card">
-        <h3>Phones and safety</h3>
-        <ul class="pack-list">
-          <li><strong>Phone Hotel:</strong> phones and gadgets are collected and logged at check-in, so conversations get everyone's full attention.</li>
-          <li><strong>Return:</strong> devices go back at check-out on Day 5, with a short chat about healthy phone use at home.</li>
-          <li><strong>Emergencies:</strong> parents and guardians get a direct camp-office number before camp.</li>
-          <li><strong>Safeguarding:</strong> every mentor and volunteer is background-checked, and a first-aid kit and medical plan are in place throughout.</li>
-        </ul>
-      </div>
-      <div class="pack-card">
-        <h3>What to pack</h3>
-        <ul class="pack-list">
-          <li><strong>Bed linen:</strong> sheets, a blanket or duvet, and a pillowcase for four nights.</li>
-          <li>Bible, journal, and pen.</li>
-          <li>Modest, comfortable clothes for sport and work, plus a warm layer for cool mornings and evenings.</li>
-          <li>Closed shoes for walking, chores, and outdoor activities.</li>
-          <li>Rain gear: early December can bring short rains.</li>
-          <li>Toiletries, a bath towel, and a reusable water bottle.</li>
-          <li>Any prescribed medication, clearly labelled, to hand to a mentor at check-in.</li>
-        </ul>
-      </div>
-      <div class="pack-card">
-        <h3>Please leave at home</h3>
-        <ul class="pack-list leave">
-          <li>Phones, tablets, laptops, gaming devices, and smartwatches. If one comes for the journey, it goes straight into the Phone Hotel.</li>
-          <li>Jewellery, large amounts of cash, and other valuables.</li>
-          <li>Energy drinks, vapes, alcohol, and non-prescribed substances.</li>
-          <li>Outside snacks. Meals are provided at set times.</li>
-        </ul>
-      </div>
+<!-- ================= WEEK AT A GLANCE ================= -->
+<section class="band band-dark">
+  <div class="wrap">
+    <div class="section-label on-dark">The week at a glance</div>
+    <h2 class="section-heading on-dark">Not a lot of downtime. <em>On purpose.</em></h2>
+    <div class="glance-cards">
+      <div class="gc-card"><div class="gc-pill">Daily</div><div class="gc-icon">👥</div><div class="gc-title">Mentor small groups</div><div class="gc-body">The same mentor and small group all week.</div></div>
+      <div class="gc-card"><div class="gc-pill">Day 3</div><div class="gc-icon">🛠️</div><div class="gc-title">Community service</div><div class="gc-body">A full afternoon of hands-on service, together.</div></div>
+      <div class="gc-card"><div class="gc-pill">Nightly</div><div class="gc-icon">🔥</div><div class="gc-title">Worship and campfire</div><div class="gc-body">Fellowship, testimonies and honest conversation.</div></div>
+      <div class="gc-card"><div class="gc-pill">All week</div><div class="gc-icon">📵</div><div class="gc-title">Distraction-free</div><div class="gc-body">Devices are stored at check-in so conversations get full attention.</div></div>
+      <div class="gc-card"><div class="gc-pill">Closing</div><div class="gc-icon">🕊️</div><div class="gc-title">Legacy and commissioning</div><div class="gc-body">A closing project and a send-off ceremony.</div></div>
     </div>
   </div>
 </section>
@@ -483,172 +346,74 @@ James is married to Pauline, with whom they are blessed with two beautiful daugh
   </div>
 </section>
 
-<!-- ================= INVESTMENT ================= -->
-<section class="section cream" id="investment">
-  <div class="inner">
-    <div class="section-label">The investment</div>
-    <h2 class="section-heading">Register early and <em>save KES 3,000.</em></h2>
-    <p class="section-sub">Lodging, 12 vegetarian meals, and all materials are included. The early fee is for families who register and pay by the deadline, so we can plan well. Registration closes at 6:00 PM on Friday 27 November 2026.</p>
-
-    <div class="tiers">
-      <div class="tier early">
-        <span class="tier-badge">Early registration</span>
-        <div class="tier-price">KES 7,000</div>
-        <div class="tier-when">Registered and paid by 11:59 PM, Wednesday 25 November 2026</div>
-        <div class="tier-note">Lodging, meals, and materials included. This is the fee we hope every family can manage.</div>
-      </div>
-      <div class="tier late">
-        <span class="tier-badge">Late registration</span>
-        <div class="tier-price">KES 10,000</div>
-        <div class="tier-when">Thursday 26 and Friday 27 November 2026</div>
-        <div class="tier-note">Same five days, same mentors. The later fee helps cover the extra cost of last-minute catering and preparation. Registration closes at 6:00 PM on Friday 27 November.</div>
-      </div>
-    </div>
-
-    <div class="steps">
-      <div class="step"><div class="step-num">1</div><div class="step-title">Fill in the form</div><div class="step-body">Tell us about your teen, plus any allergies, medication, and an emergency contact. <a href="https://form.jotform.com/262450461253047" target="_blank" rel="noopener" style="color:var(--forest);font-weight:500;">Open the form</a>.</div></div>
-      <div class="step"><div class="step-num">2</div><div class="step-title">Pay by M-Pesa</div><div class="step-body">Pay to M-Pesa <strong>Till number 5526724</strong>. Use your teen's full name as the reference, and pay by the deadline to secure the early fee.</div></div>
-      <div class="step"><div class="step-num">3</div><div class="step-title">Get your confirmation</div><div class="step-body">Your place is confirmed once we receive your registration <strong>and</strong> payment. We'll message you on WhatsApp with next steps.</div></div>
-    </div>
-
-    <div class="care-note">
-      <strong>Walking together on costs</strong>
-      <p>Every shilling goes toward giving young people five days of Scripture, mentorship, and honest growth on a tight budget. Families who can are warmly encouraged to register at the early fee, and if you are able and moved to give more, your generosity helps carry the cost of mentoring the next generation.</p>
-      <p>If cost is a real barrier for your family, please tell us on the form and we will reach out with compassion. Questions? WhatsApp <a href="https://wa.me/254717585709" target="_blank" rel="noopener">+254 717 585709</a>.</p>
-    </div>
-
-    <div class="policy" id="refund-policy">
-      <h3>Refunds and transfers</h3>
-      <p>We plan food, beds, and mentors around every registered camper, so here is how refunds and transfers work. We will always treat families with kindness and fairness.</p>
-      <ul>
-        <li><strong>If we cancel, or cannot offer a place:</strong> you receive a full refund, or a transfer to the next Thrive bootcamp, whichever you prefer. The same applies if we cannot safely meet your teen's medical needs.</li>
-        <li><strong>Cancel by 11:59 PM on Thursday 26 November:</strong> full refund, less any M-Pesa transaction charge.</li>
-        <li><strong>Cancel from 10:00 AM on Friday 27 November until check-in:</strong> 50% refund, or a full credit toward a future Thrive programme, valid for 12 months. By then food and lodging are already committed.</li>
-        <li><strong>No-shows, leaving early, or cancelling after check-in:</strong> no refund. If there is a genuine medical or family emergency, talk to us and we will consider a credit.</li>
-        <li><strong>Transfers:</strong> you may pass your place to another teen aged 14–18 at no cost until check-in. They complete the registration form, and the fee already paid stays as paid. If you cancel and register again after 25 November, the late fee applies.</li>
-        <li><strong>Campership/Sponsorship places</strong> are for the named camper and cannot be transferred.</li>
-        <li><strong>How to ask:</strong> WhatsApp <a href="https://wa.me/254717585709" target="_blank" rel="noopener" style="color:var(--forest);font-weight:600;">+254 717 585709</a> or email teensmentor365@gmail.com with your teen's name and the M-Pesa transaction code. Refunds go back to the paying number within 7 working days.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
 <!-- ================= FAQ ================= -->
-<section class="section" id="faq">
-  <div class="inner">
-    <div class="section-label">Questions parents ask first</div>
+<section class="band band-alt" id="faq">
+  <div class="wrap">
+    <div class="section-label">Questions people ask first</div>
     <h2 class="section-heading">Good <em>questions.</em></h2>
 
     <details>
-      <summary>How do I register, and when do I pay?</summary>
-      <p class="faq-answer">Complete the <a href="https://form.jotform.com/262450461253047" target="_blank" rel="noopener">registration form</a>, then pay by M-Pesa. Registering and paying by 11:59 PM on Wednesday 25 November 2026 secures the early fee of KES 7,000. On Thursday 26 and Friday 27 November the fee is KES 10,000, and registration closes at 6:00 PM on Friday 27 November. A place is confirmed once we have both your form and your payment.</p>
+      <summary>When are the next bootcamps?</summary>
+      <p class="faq-answer">Dates for both the Teen and the Young Adult Bootcamp are still being agreed. Register your interest and we’ll contact you first when they’re confirmed.</p>
     </details>
+
     <details>
-      <summary>Is my teen safe at the venue, and without a phone?</summary>
-      <p class="faq-answer">Yes. The venue is a secure residential home, every mentor and volunteer is background-checked, and campers are supervised throughout. Phones are stored safely in the Phone Hotel, and the camp-office number is answered at any hour, so you can always reach us.</p>
+      <summary>Does registering interest commit me to anything?</summary>
+      <p class="faq-answer">No. It tells us who would like to come so we can plan dates, venue and mentors. Places are confirmed only once dates and fees are announced and registration opens.</p>
     </details>
+
     <details>
-      <summary>What if there's a family emergency during the week?</summary>
-      <p class="faq-answer">Devices are stored, never lost. You'll have a direct camp-office number before drop-off, and mentors will pause a session straight away if an urgent message comes through.</p>
+      <summary>How much will it cost?</summary>
+      <p class="faq-answer">Fees will be confirmed with the dates and include lodging, meals and materials. If cost is the only thing standing in the way, tell us on the form. We work hard to make sure finances don’t keep anyone out.</p>
     </details>
+
     <details>
-      <summary>What about food, allergies, and medication?</summary>
-      <p class="faq-answer">Meals are vegetarian: a hearty breakfast, a medium lunch, and a light dinner. Please list any allergies, dietary needs, and medical details on the registration form. Prescribed medication should be clearly labelled and handed to a mentor at check-in.</p>
+      <summary>Is my teen safe without a phone for five days?</summary>
+      <p class="faq-answer">Every mentor and volunteer is background-checked, at least two mentors are on site at all times, and a camp-office number is shared with families before check-in for anything urgent.</p>
     </details>
+
     <details>
-      <summary>Will you talk about sensitive topics like sexuality and addiction?</summary>
-      <p class="faq-answer">Yes, honestly and with care, always in a Scripture-grounded, age-appropriate way, led by trained mentors. These sessions include teaching on personal safety and how to speak up. If you would like to talk through the content before registering, WhatsApp us on <a href="https://wa.me/254717585709" target="_blank" rel="noopener">+254 717 585709</a>.</p>
-    </details>
-    <details>
-      <summary>What does a typical day look like, and how are groups formed?</summary>
-      <p class="faq-answer">Days mix Scripture teaching, mentor small groups of 6–8, morning movement and practical work, rest, and evening worship and campfire time. Our leadership team arranges groups and rooms thoughtfully to support care and connection.</p>
-    </details>
-    <details>
-      <summary>My teen isn't big on church. Will they feel out of place?</summary>
-      <p class="faq-answer">Thrive is built around Scripture, but the week leads with honest conversation, not performance. Doubts and questions are welcome here.</p>
-    </details>
-    <details>
-      <summary>How do we get to the venue?</summary>
-      <p class="faq-answer">We will confirm the drop-off point, any group transport we arrange, and the exact pin in Nkoroi, Kajiado with registered families before camp. If you need help with transport, tell us on the form.</p>
-    </details>
-    <details>
-      <summary>What is your refund and transfer policy?</summary>
-      <p class="faq-answer">In short: a full refund (less M-Pesa charges) if you cancel by 11:59 PM on Thursday 26 November, 50% or a future-programme credit from Friday 27 November until check-in, and free transfers to another teen aged 14–18. The full details are in the <a href="#refund-policy">refunds and transfers</a> section above.</p>
+      <summary>My teen isn’t big on church. Will they feel out of place?</summary>
+      <p class="faq-answer">Thrive is built around Scripture, but the week leads with honest conversation, not performance. Doubt and questions are welcome.</p>
     </details>
   </div>
 </section>
 
 <!-- ================= FINAL CTA ================= -->
 <section class="cta-footer">
-  <h2>Give your teen a week that <span>shapes the years ahead.</span></h2>
-  <p>Sunday 29 November to Thursday 3 December 2026 · Joy Homestay, Nkoroi, Kajiado · KES 7,000 until 25 November, KES 10,000 until registration closes on 27 November at 6:00 PM.</p>
-  <div class="cta-row">
-    <a class="btn-gold" href="https://form.jotform.com/262450461253047" target="_blank" rel="noopener">Reserve a spot</a>
-    <a class="btn-outline" href="https://wa.me/254717585709" target="_blank" rel="noopener">Ask us on WhatsApp</a>
+  <div class="cta-footer-inner">
+    <h2>The next one starts with <span>you</span> saying yes.</h2>
+    <p>We set dates around the young people who want to come. Register your interest for the Teen or Young Adult Bootcamp and you’ll be first to hear when dates and registration open.</p>
+    <a class="btn-inverse" href="https://form.jotform.com/262450728283056" target="_blank" rel="noopener">Register your interest</a>
+    <div class="verse-footer">“As iron sharpens iron, so one person sharpens another.” Proverbs 27:17</div>
   </div>
-  <div class="verse-footer">“As iron sharpens iron, so one person sharpens another.” — Proverbs 27:17</div>
 </section>
 
 <!-- ================= FOOTER ================= -->
 <footer>
-  <div class="footer-inner">
+  <div class="wrap footer-inner">
     <div class="footer-brand">
-      <a class="footer-logo" href="index.html">Thrive<span>.</span></a>
-      <p>Guiding young lives through life's challenges. Faith-rooted, practical, and built for transformation that sticks.</p>
+      <div class="footer-logo"><img src="thrive-icon.png" alt="">Thrive<span>.</span></div>
+      <p>Discipling teens and young adults through mentorship, Scripture and real conversation.</p>
     </div>
     <div class="footer-col">
-      <h4>Teen Bootcamp</h4>
-      <a href="#program">The programme</a>
-      <a href="#mentors">Mentors</a>
-      <a href="#info-pack">Parent information</a>
-      <a href="#investment">Investment</a>
-    </div>
-    <div class="footer-col">
-      <h4>Thrive</h4>
-      <a href="about.html">About</a>
-      <a href="programmes.html">Programmes</a>
-      <a href="resources.html">Resources</a>
-      <a href="coach.html">Meet the Coach</a>
+      <h4>Bootcamps</h4>
+      <a href="#bootcamps">Teen and Young Adult</a>
+      <a href="#program">The Week</a>
+      <a href="#faq">FAQ</a>
+      <a href="index.html">About Thrive</a>
     </div>
     <div class="footer-col">
       <h4>Contact</h4>
       <a href="mailto:teensmentor365@gmail.com">teensmentor365@gmail.com</a>
-      <a href="https://wa.me/254717585709" target="_blank" rel="noopener">WhatsApp +254 717 585709</a>
+      <span>WhatsApp: +254 717 585709</span>
     </div>
   </div>
-  <div class="footer-bottom">
-    <div class="footer-verse">Your information is only used to tell you about this bootcamp.</div>
+  <div class="wrap footer-bottom">
+    <div class="footer-verse">Your information is only used to tell you about Thrive bootcamps.</div>
     <a class="footer-email" href="mailto:teensmentor365@gmail.com">teensmentor365@gmail.com</a>
   </div>
 </footer>
 
-<script>
-  // Early-bird cut-off: Wednesday 25 November 2026, 11:59 PM East Africa Time (UTC+3).
-  // Registration closes: Friday 27 November 2026, 6:00 PM East Africa Time.
-  // The page switches itself: early fee -> late fee -> closed (registration links turn into WhatsApp links).
-  (function () {
-    var EARLY_END = new Date('2026-11-25T23:59:59+03:00').getTime();
-    var CLOSE = new Date('2026-11-27T23:59:59+03:00').getTime();
-    var now = Date.now();
-    var root = document.documentElement;
-    if (now > CLOSE) {
-      root.classList.add('is-late', 'is-closed');
-      var wa = 'https://wa.me/254717585709?text=' + encodeURIComponent('Hello Thrive, I would like to ask about the Teen Bootcamp (29 Nov to 3 Dec).');
-      var links = document.querySelectorAll('a[href*="form.jotform.com"]');
-      for (var i = 0; i < links.length; i++) {
-        var a = links[i];
-        a.setAttribute('href', wa);
-        var isBtn = /(nav-cta|btn-gold|btn-white)/.test(a.className);
-        a.textContent = isBtn ? 'Message us on WhatsApp' : 'message us on WhatsApp';
-      }
-    } else if (now > EARLY_END) {
-      root.classList.add('is-late');
-    } else {
-      var days = Math.ceil((EARLY_END - now) / 86400000);
-      var el = document.getElementById('daysLeft');
-      if (el) el.textContent = days <= 1 ? 'Last day at the early price.' : days + ' days left at the early price.';
-    }
-  })();
-</script>
 </body>
 </html>
